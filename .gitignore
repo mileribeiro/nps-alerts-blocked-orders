@@ -1,0 +1,13 @@
+# Arquivos gerados pela automacao
+alertas/
+
+# Ambientes locais
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Notebooks e sistema
+.ipynb_checkpoints/
+.DS_Store
